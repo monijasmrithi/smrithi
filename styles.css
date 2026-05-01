@@ -1,0 +1,19 @@
+:root { --cream:#e9dfd0; --ink:#222; --salmon:#e8a18f; --blue:#1f2d8f; }
+*{box-sizing:border-box} body{margin:0;font-family:Inter,sans-serif;color:var(--ink);background:#f3f3f3}
+section{padding:48px 6vw}
+.hero{min-height:520px;background:url('https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;display:flex;align-items:center}
+.hero-overlay h1{font-family:'Teko',sans-serif;font-size:92px;line-height:.85;margin:0;color:#fff;letter-spacing:4px}
+.hero-overlay h3,.hero-overlay p{color:#fff}
+.btn{display:inline-block;background:#fff;color:#222;padding:12px 28px;text-decoration:none;font-weight:700}
+.delivery{background:var(--cream);text-align:center}.delivery h2{font-size:48px;margin:0}.subtitle{letter-spacing:1px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:30px}.card{background:#efefef}.card img{width:100%;height:170px;object-fit:cover}.card p{padding:0 14px 18px;font-size:12px}
+.story{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:start;background:#efe7dc}.story h2{font-size:52px;line-height:1}.coral{background:var(--salmon);color:#fff}
+.forms-grid{display:grid;grid-template-columns:1fr 1fr;background:#d9d9d9;gap:30px}.left-copy h2{font-family:'Bebas Neue',sans-serif;font-size:86px;line-height:.85;margin:0}.tiny{font-family:'Teko',sans-serif;letter-spacing:2px}
+.panel{border:1px solid #555;padding:22px;border-radius:8px}.salmon{background:var(--salmon)}
+label{display:block;font-size:13px;margin-bottom:10px} input,textarea{width:100%;padding:10px;border:1px solid #b66;background:#f2b2a3}
+.pill{width:100%;padding:9px;border:none;border-radius:30px;background:#f6e5d4;cursor:pointer}
+.order-zone{display:grid;grid-template-columns:1fr 1fr;background:#2a2f9f;gap:25px;align-items:center}
+.order-form{background:#ececf6;padding:20px;border-radius:6px} fieldset{border:none;padding:0;margin:10px 0} fieldset label{background:#dde0ee;padding:8px;margin-bottom:7px}
+.order-copy h2{font-family:Cinzel,serif;color:#fff;font-size:68px;line-height:1} .order-copy span{color:#6d8dff} .order-copy p{color:#fff;font-family:Cinzel,serif;font-size:36px;line-height:1.1}
+.dark{background:#1b2a86;color:#fff}
+@media (max-width:900px){.cards,.story,.forms-grid,.order-zone{grid-template-columns:1fr}.hero-overlay h1{font-size:68px}.left-copy h2{font-size:58px}.order-copy p{font-size:24px}}

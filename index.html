@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Record Writing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;600;700;800&family=Teko:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <section class="hero">
+      <div class="hero-overlay">
+        <h1>RECORD<br />WRITING</h1>
+        <h3>ORDERS ONLY FROM CHENNAI</h3>
+        <p>Worrying about record submission<br />when you have tons of exams?</p>
+        <a class="btn" href="#order-form">ORDER NOW</a>
+      </div>
+    </section>
+
+    <section class="delivery">
+      <h2>WHAT DO WE DELIVER</h2>
+      <p class="subtitle">NEATLY HAND WRITTEN COPIES OF RECORD BOOKS</p>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1636466497217-26a8cbeaf0aa?auto=format&fit=crop&w=600&q=80" alt="Physics" />
+          <h4>PHYSICS</h4>
+          <p>FROM PENDULUMS TO ZENER DIODES WE DELIVER THE FINEST WORKS TO YOU</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=600&q=80" alt="Chemistry" />
+          <h4>CHEMISTRY</h4>
+          <p>WORRIED ABOUT TITRING TITRATIONS? GIVE US YOUR READINGS AND WE'VE GOT YOUR BACK</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1642790551116-18e150f24886?auto=format&fit=crop&w=600&q=80" alt="Biology and Math" />
+          <h4>BIOLOGY/MATH</h4>
+          <p>EITHER MATH OR BIO WE GIVE YOU THE RECORDS WITH PRECISE DIAGRAMS AND GRAPHS</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="story">
+      <div>
+        <h2>NO MORE WORRIES ABOUT BALANCING YOUR RECORD SUBMISSION ALONG WITH YOUR EXAMS</h2>
+      </div>
+      <div>
+        <p>
+          We've gone through the same trauma of writing a book that was already printed decades ago.
+          Therefore we are here to rescue all our highschool buddies from chennai to save their time by
+          promising their record notes with us.
+        </p>
+        <a class="btn coral" href="#gallery">View our works</a>
+      </div>
+    </section>
+
+    <section class="forms-grid" id="forms">
+      <div class="left-copy">
+        <h2>FOR FURTHER QUERIES</h2>
+        <p class="tiny">SEND YOUR DOUBTS THROUGH THIS FORM</p>
+        <h3>Contact us through</h3>
+        <p>(Insta id)<br />Only DMs are permitted</p>
+      </div>
+      <form id="contact-form" class="panel salmon">
+        <h3>Contact Form</h3>
+        <label>Name<input name="name" required /></label>
+        <label>Email address<input type="email" name="email" required /></label>
+        <label>Leave a message<textarea name="message" rows="3" required></textarea></label>
+        <button type="submit" class="pill">Submit</button>
+        <small>Your data is sent to your Contact Excel sheet.</small>
+      </form>
+    </section>
+
+    <section class="order-zone" id="order-form">
+      <form id="order-form-sheet" class="order-form">
+        <h3>Choose the Subject you want us to write:</h3>
+        <label>Student's Name*<input name="student_name" required /></label>
+        <fieldset>
+          <legend>Select the required subject*</legend>
+          <label><input type="checkbox" name="subject" value="Physics" /> Physics</label>
+          <label><input type="checkbox" name="subject" value="Chemistry" /> Chemistry</label>
+          <label><input type="checkbox" name="subject" value="Biology" /> Biology</label>
+          <label><input type="checkbox" name="subject" value="Maths" /> Maths</label>
+        </fieldset>
+        <label>Contact No*<input name="contact" required /></label>
+        <button type="submit" class="pill dark">Submit</button>
+        <small>Your data is sent to your Orders Excel sheet.</small>
+      </form>
+      <div class="order-copy">
+        <h2>You command<br /><span>WE WRITE</span></h2>
+        <p>PLACE YOUR ORDERS HERE AND OUR TEAM WILL CONTACT YOU IN A WHILE</p>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
